@@ -1,0 +1,182 @@
+﻿[
+    {
+        "key":  "hangar-aviones",
+        "file":  "File:Museo Aeronáutico Luis Hernán Paredes de Maracay.jpg",
+        "url":  "https://commons.wikimedia.org/wiki/File:Museo_Aeron%C3%A1utico_Luis_Hern%C3%A1n_Paredes_de_Maracay.jpg",
+        "artist":  "Carlos E. Perez S.L",
+        "license":  "CC BY-SA 4.0",
+        "w":  4745,
+        "h":  2572,
+        "bytes":  755342
+    },
+    {
+        "key":  "entrada",
+        "file":  "File:Entrada del Museo Aeronáutico de Maracay.jpg",
+        "url":  "https://commons.wikimedia.org/wiki/File:Entrada_del_Museo_Aeron%C3%A1utico_de_Maracay.jpg",
+        "artist":  "Muago",
+        "license":  "CC0",
+        "w":  4160,
+        "h":  1920,
+        "bytes":  342111
+    },
+    {
+        "key":  "hangar-fachada",
+        "file":  "File:Museo Aeronáutico Coronel Luis Hernán Paredes.jpg",
+        "url":  "https://commons.wikimedia.org/wiki/File:Museo_Aeron%C3%A1utico_Coronel_Luis_Hern%C3%A1n_Paredes.jpg",
+        "artist":  "Carlos E. Perez S.L",
+        "license":  "CC BY-SA 4.0",
+        "w":  3754,
+        "h":  2507,
+        "bytes":  572703
+    },
+    {
+        "key":  "salon-27n",
+        "file":  "File:Museo Aeronáutico de Maracay 2.jpg",
+        "url":  "https://commons.wikimedia.org/wiki/File:Museo_Aeron%C3%A1utico_de_Maracay_2.jpg",
+        "artist":  "Muago",
+        "license":  "CC0",
+        "w":  4160,
+        "h":  1920,
+        "bytes":  405461
+    },
+    {
+        "key":  "hangar-1920",
+        "file":  "File:Museo Aeronáutico Luis Hernán Paredes.JPG",
+        "url":  "https://commons.wikimedia.org/wiki/File:Museo_Aeron%C3%A1utico_Luis_Hern%C3%A1n_Paredes.JPG",
+        "artist":  "Carlos E. Perez S.L",
+        "license":  "CC BY-SA 4.0",
+        "w":  4288,
+        "h":  2864,
+        "bytes":  587228
+    },
+    {
+        "key":  "caudron",
+        "file":  "File:Caudron G.3 en el Museo Aeronáutico de Maracay.jpg",
+        "url":  "https://commons.wikimedia.org/wiki/File:Caudron_G.3_en_el_Museo_Aeron%C3%A1utico_de_Maracay.jpg",
+        "artist":  "Muago",
+        "license":  "CC0",
+        "w":  3264,
+        "h":  1504,
+        "bytes":  473750
+    },
+    {
+        "key":  "dc3",
+        "file":  "File:YV-C-AKE Douglas DC-3 Linea Aeropostal Venezolana (7453175010).jpg",
+        "url":  "https://commons.wikimedia.org/wiki/File:YV-C-AKE_Douglas_DC-3_Linea_Aeropostal_Venezolana_(7453175010).jpg",
+        "artist":  "Aeroprints.com",
+        "license":  "CC BY-SA 3.0",
+        "w":  2304,
+        "h":  1536,
+        "bytes":  701542
+    },
+    {
+        "key":  "vampire",
+        "file":  "File:De Havilland DH100 Vampire FB (FAV 3C35).jpg",
+        "url":  "https://commons.wikimedia.org/wiki/File:De_Havilland_DH100_Vampire_FB_(FAV_3C35).jpg",
+        "artist":  "Carlos E. Perez S.L",
+        "license":  "CC BY-SA 4.0",
+        "w":  4001,
+        "h":  2223,
+        "bytes":  596613
+    },
+    {
+        "key":  "stearman",
+        "file":  "File:Boeing Stearman PT-17 Kaydet.jpg",
+        "url":  "https://commons.wikimedia.org/wiki/File:Boeing_Stearman_PT-17_Kaydet.jpg",
+        "artist":  "Carlos E. Perez S.L",
+        "license":  "CC BY-SA 4.0",
+        "w":  3404,
+        "h":  2258,
+        "bytes":  602137
+    },
+    {
+        "key":  "autogiro",
+        "file":  "File:1XDT Auto Gyro Venezuela Airforce (7453177410).jpg",
+        "url":  "https://commons.wikimedia.org/wiki/File:1XDT_Auto_Gyro_Venezuela_Airforce_(7453177410).jpg",
+        "artist":  "Aeroprints.com",
+        "license":  "CC BY-SA 3.0",
+        "w":  2304,
+        "h":  1536,
+        "bytes":  524190
+    },
+    {
+        "key":  "canberra",
+        "file":  "File:2-A-39 English Eletric Canberra B82 Venezuela Airforce (7453150364).jpg",
+        "url":  "https://commons.wikimedia.org/wiki/File:2-A-39_English_Eletric_Canberra_B82_Venezuela_Airforce_(7453150364).jpg",
+        "artist":  "Aeroprints.com",
+        "license":  "CC BY-SA 3.0",
+        "w":  2304,
+        "h":  1536,
+        "bytes":  660536
+    },
+    {
+        "key":  "c47",
+        "file":  "File:Douglas C-47 Skytrain - Hunting Jet Provost T.52 - Embraer EMB 312 Tucano.jpg",
+        "url":  "https://commons.wikimedia.org/wiki/File:Douglas_C-47_Skytrain_-_Hunting_Jet_Provost_T.52_-_Embraer_EMB_312_Tucano.jpg",
+        "artist":  "Carlos E. Perez S.L",
+        "license":  "CC BY-SA 4.0",
+        "w":  7539,
+        "h":  2627,
+        "bytes":  543802
+    },
+    {
+        "key":  "sabre",
+        "file":  "File:0984 NA F-86 Sabre Venezuelan Airforce (7453156340).jpg",
+        "url":  "https://commons.wikimedia.org/wiki/File:0984_NA_F-86_Sabre_Venezuelan_Airforce_(7453156340).jpg",
+        "artist":  "Aeroprints.com",
+        "license":  "CC BY-SA 3.0",
+        "w":  2304,
+        "h":  1536,
+        "bytes":  762000
+    },
+    {
+        "key":  "morane",
+        "file":  "File:2 Morane-Saulnier Ms.147 (7454373286).jpg",
+        "url":  "https://commons.wikimedia.org/wiki/File:2_Morane-Saulnier_Ms.147_(7454373286).jpg",
+        "artist":  "Aeroprints.com",
+        "license":  "CC BY-SA 3.0",
+        "w":  2304,
+        "h":  1536,
+        "bytes":  375568
+    },
+    {
+        "key":  "bronco",
+        "file":  "File:2641 Rockwell OV-10E Bronco Venezuela Airforce (7453147600).jpg",
+        "url":  "https://commons.wikimedia.org/wiki/File:2641_Rockwell_OV-10E_Bronco_Venezuela_Airforce_(7453147600).jpg",
+        "artist":  "Aeroprints.com",
+        "license":  "CC BY-SA 3.0",
+        "w":  2304,
+        "h":  1536,
+        "bytes":  579137
+    },
+    {
+        "key":  "tucano",
+        "file":  "File:Embraer EMB-312 AT-27 Tucano de la AMBV.jpg",
+        "url":  "https://commons.wikimedia.org/wiki/File:Embraer_EMB-312_AT-27_Tucano_de_la_AMBV.jpg",
+        "artist":  "Carlos E. Perez S.L",
+        "license":  "CC BY-SA 4.0",
+        "w":  3264,
+        "h":  1844,
+        "bytes":  1035454
+    },
+    {
+        "key":  "kansan",
+        "file":  "File:Beechcraft AT-11 Kansan at the Museo Aeronáutico de Maracay.jpg",
+        "url":  "https://commons.wikimedia.org/wiki/File:Beechcraft_AT-11_Kansan_at_the_Museo_Aeron%C3%A1utico_de_Maracay.jpg",
+        "artist":  "Carlos E. Perez S.L",
+        "license":  "CC BY-SA 4.0",
+        "w":  4288,
+        "h":  2864,
+        "bytes":  644713
+    },
+    {
+        "key":  "dove",
+        "file":  "File:2531 De Havilland DH-104 Dove 2A Venezueala Airforce (7453148908).jpg",
+        "url":  "https://commons.wikimedia.org/wiki/File:2531_De_Havilland_DH-104_Dove_2A_Venezueala_Airforce_(7453148908).jpg",
+        "artist":  "Aeroprints.com",
+        "license":  "CC BY-SA 3.0",
+        "w":  2304,
+        "h":  1536,
+        "bytes":  519615
+    }
+]
